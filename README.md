@@ -1,129 +1,169 @@
-🎮 PC Trophy
 
-Your PC Game Library. Your Achievements. Your Progress.
 
-PC Trophy is a Windows desktop application designed to bring a console-style gaming experience to PC players.
+ # 🎮 PC Trophy
+
+**Your PC Game Library. Your Achievements. Your Progress.**
+
+PC Trophy is a Windows desktop application that brings a console-style gaming experience to PC players.
 
 Organize your games, launch them from one place, track your playtime, unlock trophies, and earn XP as you progress through your gaming journey.
 
 PC Trophy aims to support both classic PC games and modern releases, including portable and community-made game builds.
 
-✨ Features
+> **Project status:** version 1.0.0, under active testing. Some features are still being fixed (see [Known Issues](#-known-issues)).
 
-🎮 Game Library
+---
+
+## ✨ Features
+
+### 🎮 Game Library
 
 - Add PC games to your personal library.
 - Launch games directly from PC Trophy.
 - Support for portable, extracted, and community-made game builds.
-- Keep your original game files and folder structure intact.
+- Your original game files and folder structure stay untouched.
 - Track game launches and playtime.
 
-🏆 Trophy System
+### 🏆 Trophy System
 
 - Bronze, Silver, Gold, and Platinum trophies.
-- Manual trophy unlocking.
 - Automatic trophy detection through supported game-specific detector rules.
+- Manual trophy unlocking (this option may change in future versions).
 - Customizable game trophy lists using JSON files.
 - Earn XP when trophies are unlocked.
 
-Important: Automatic trophy detection is not universally supported. It requires a reliable, game-specific detection rule. Unsupported or unknown save formats are not automatically treated as completed achievements.
+> **Important:** Automatic trophy detection is not universally supported. It needs a reliable, game-specific detection rule. Unsupported, encrypted or unknown save formats are never treated as completed achievements.
 
-⭐ XP & Level System
+### ⭐ XP & Level System
 
 - Earn XP by unlocking trophies.
 - Progress through 50 player levels.
 - Higher levels require increasingly more XP.
-- Unlock special account trophies when reaching new levels.
+- Unlock special account trophies when you reach a new level.
 
-XP rewards:
+| Trophy   | XP  |
+|----------|-----|
+| Bronze   | 25  |
+| Silver   | 50  |
+| Gold     | 75  |
+| Platinum | 100 |
 
-- Bronze: 25 XP
-- Silver: 50 XP
-- Gold: 75 XP
-- Platinum: 100 XP
-
-📊 Player Profile & Statistics
+### 📊 Player Profile & Statistics
 
 - Local player profile.
 - Player level and XP progress.
 - Game library statistics.
-- Trophy statistics.
 - Playtime tracking.
 
-🖼️ Game Artwork
+### 🖼️ Game Artwork *(being fixed)*
 
-- Search for authentic game artwork through the Steam Store.
-- Select your own game covers and screenshots.
-- Cache downloaded artwork locally.
+- Search for game artwork through the Steam Store.
+- Choose your own covers and screenshots.
+- Downloaded artwork is cached locally.
 
-🔍 Save File Finder
+### 🔍 Save File Finder *(being fixed)*
 
-- Search common Windows game-save locations.
-- Find potential save and configuration files.
-- Open the folder containing selected files.
-- Does not modify game-save files.
+- Search common Windows save locations.
+- List potential save and configuration files.
+- Open the folder that contains a selected file.
+- Never modifies your save files.
 
-⚠️ Important Limitations
+---
 
-PC Trophy is primarily a local desktop application.
+## 📸 Screenshots
 
-Not every PC game exposes its achievements or progress through accessible save files.
+Screenshots will be added soon.
 
-Automatic trophy detection depends on verified game-specific rules. It cannot reliably detect every in-game event, story completion, or achievement.
+---
 
-Some unofficial builds, portable games, encrypted saves, and unsupported formats may require dedicated detection support.
+## ⚠️ Important Limitations
 
-Steam artwork lookup requires an internet connection.
+PC Trophy is a local desktop application.
 
-💻 Requirements
+- Not every PC game exposes its achievements or progress through accessible save files.
+- Automatic trophy detection depends on verified game-specific rules. It cannot reliably detect every in-game event, story completion or achievement.
+- Some unofficial builds, portable games, encrypted saves and unsupported formats may need dedicated detection support.
+- Playtime is tracked only for games launched from PC Trophy.
+- Steam artwork lookup needs an internet connection.
 
-- Windows 10 or Windows 11
+---
+
+## 🔒 Privacy
+
+- Your library and profile are stored only on your computer.
+- The only online feature is the optional artwork lookup. When you use it, the game names are sent to the Steam Store to find matching artwork.
+
+---
+
+## 💻 Requirements
+
+- Windows 11 (the version it is built and tested on)
 - Python 3.10 or newer
-- Internet connection for optional Steam artwork lookup
+- Internet connection (only for the optional Steam artwork lookup)
 
-🚀 Getting Started
+---
+
+## 🚀 Getting Started
 
 1. Download the PC Trophy project.
 2. Extract the ZIP archive.
-3. Run "run.bat".
+3. Run `run.bat`.
 4. Add your games to the library.
-5. Start organizing your gaming collection!
+5. Start organizing your gaming collection.
 
-🛠️ Building the EXE
+---
+
+## 🛠️ Building the EXE
 
 To create a standalone executable:
 
-1. Run "build_exe.bat".
-2. Wait for the build process to finish.
-3. Find the generated executable in the build output folder.
+1. Run `build_exe.bat`.
+2. Wait for the build to finish.
+3. Find the executable at `dist\PC-Trophy.exe`.
 
-An internet connection may be required to install the build dependencies.
+An internet connection may be needed to install the build dependencies.
 
-💾 Local Data Storage
+---
 
-PC Trophy stores player information and game-library data locally.
+## 💾 Local Data Storage
+
+PC Trophy stores player information and game library data locally.
 
 Main data location:
 
-"%APPDATA%\PCTrophy\"
+```
+%APPDATA%\PCTrophy\
+```
 
-The "library.json" file contains local library and player-profile information.
+The `library.json` file contains your library and player profile.
 
-Important: Back up this folder before replacing or updating the application.
+> **Important:** Back up this folder before replacing or updating the application. Do not delete it when updating.
 
-📌 Project Status
+---
 
-Current Version: 1.0.0
+## 🐞 Known Issues
 
-PC Trophy is an actively developing project.
+Version 1.0.0 is still being tested. Known problems being worked on:
 
-The current priority is testing existing features, improving reliability, fixing bugs, and protecting user data.
+- Artwork download and Save File Finder may fail.
+- Playtime may be recorded incorrectly for games that start through a separate launcher.
+- Some pages may not scroll when there is a lot of content.
 
-Features and compatibility may change in future releases.
+If you find another problem, please open an issue.
 
-🔮 Future Development
+---
 
-Planned areas of improvement include:
+## 📌 Project Status
+
+**Current version: 1.0.0**
+
+PC Trophy is under active development. The current priority is testing the existing features, improving reliability, fixing bugs and protecting user data. Features and compatibility may change in future releases.
+
+---
+
+## 🔮 Future Development
+
+Planned improvements:
 
 - Improved trophy detection.
 - Better game compatibility.
@@ -132,10 +172,12 @@ Planned areas of improvement include:
 - More reliable game-time tracking.
 - Additional customization options.
 
-📜 License
+---
+
+## 📜 License
 
 License information has not been specified yet.
 
 ---
 
-PC Trophy — Play Games. Earn Trophies. Level Up.
+**PC Trophy — Play Games. Earn Trophies. Level Up.**
