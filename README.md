@@ -1,2 +1,2 @@
-# Pc-trophy
-This app is for it that you can put your game in that and see trophy of that game and see how many time you play game and another things
+you can use it this app for paly games and see special information but this version isn't complete but I make good app so if you like play game easily
+better that install this app
